@@ -118,7 +118,7 @@
     "typecheck": "tsc --noEmit"
   },
   "devDependencies": {
-    "@types/node": "^25.5.0",
+    "@types/node": "^26.0.1",
     "@types/vscode": "^1.110.0",
     "esbuild": "^0.27.4",
     "typescript": "^6.0.2"
